@@ -73,6 +73,10 @@
   .card p { color: var(--muted); font-size: 15px; margin: 0 0 16px; flex: 1; }
   .card .meta { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
   .card a.link { font-weight: 600; text-decoration: none; font-size: 15px; }
+  .buy { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+  .buy .lbl { font-size: 13px; color: var(--muted); width: 74px; }
+  .pill { display: inline-block; border: 1px solid var(--brand); border-radius: 999px; padding: 2px 12px; font-size: 14px; font-weight: 600; text-decoration: none; color: var(--brand); }
+  .pill:hover { background: var(--brand); color: #fff; }
   .tag { display: inline-block; font-size: 12px; font-weight: 600; background: var(--accent); color: var(--brand-dark); padding: 3px 9px; border-radius: 99px; margin-bottom: 12px; align-self: flex-start; }
 
   .book-img { width: 100%; height: auto; border-radius: 6px; margin-bottom: 16px; box-shadow: 0 4px 14px rgba(11,30,60,.18); }
@@ -170,32 +174,32 @@
           <img class="book-img" src="images/autopilot-design-guide.jpg" alt="Windows Autopilot Design Guide cover" loading="lazy" width="480">
           <h3>Windows Autopilot Design Guide</h3>
           <p>Planning, designing and deploying modern Windows devices, now including Windows Autopilot device preparation.</p>
-          <div><span class="meta" style="display:inline-block;min-width:78px;margin:0">Paperback</span><a class="link" href="https://www.amazon.co.uk/dp/B0HSSRJTPC" target="_blank" rel="noopener">Amazon UK</a> &middot; <a class="link" href="https://www.amazon.com/dp/B0HSSRJTPC" target="_blank" rel="noopener">Amazon US</a></div>
-          <div><span class="meta" style="display:inline-block;min-width:78px;margin:0">Kindle</span><a class="link" href="https://www.amazon.co.uk/dp/B0H72H21QG" target="_blank" rel="noopener">Amazon UK</a> &middot; <a class="link" href="https://www.amazon.com/dp/B0H72H21QG" target="_blank" rel="noopener">Amazon US</a></div>
+          <div class="buy"><span class="lbl">Paperback</span><a class="pill" href="https://www.amazon.co.uk/dp/B0HSSRJTPC" target="_blank" rel="noopener" aria-label="Paperback on Amazon UK">UK</a><a class="pill" href="https://www.amazon.com/dp/B0HSSRJTPC" target="_blank" rel="noopener" aria-label="Paperback on Amazon US">US</a></div>
+          <div class="buy"><span class="lbl">Kindle</span><a class="pill" href="https://www.amazon.co.uk/dp/B0H72H21QG" target="_blank" rel="noopener" aria-label="Kindle on Amazon UK">UK</a><a class="pill" href="https://www.amazon.com/dp/B0H72H21QG" target="_blank" rel="noopener" aria-label="Kindle on Amazon US">US</a></div>
         </div>
         <div class="card">
           <img class="book-img" src="images/autopilot-deployment-profile-implementation-guide.jpg" alt="Windows Autopilot Deployment Profile Implementation Guide cover" loading="lazy" width="480">
           <h3>Windows Autopilot Deployment Profile Implementation Guide</h3>
           <p>Step-by-step implementation of Windows Autopilot deployment profiles.</p>
-          <div><span class="meta" style="display:inline-block;min-width:78px;margin:0">Paperback</span><a class="link" href="https://www.amazon.co.uk/dp/B0HH4CLNG2" target="_blank" rel="noopener">Amazon UK</a> &middot; <a class="link" href="https://www.amazon.com/dp/B0HH4CLNG2" target="_blank" rel="noopener">Amazon US</a></div>
+          <div class="buy"><span class="lbl">Paperback</span><a class="pill" href="https://www.amazon.co.uk/dp/B0HH4CLNG2" target="_blank" rel="noopener" aria-label="Paperback on Amazon UK">UK</a><a class="pill" href="https://www.amazon.com/dp/B0HH4CLNG2" target="_blank" rel="noopener" aria-label="Paperback on Amazon US">US</a></div>
         </div>
         <div class="card">
           <img class="book-img" src="images/intune-app-deployment-design-guide.jpg" alt="Microsoft Intune Application Deployment Design Guide cover" loading="lazy" width="480">
           <h3>Microsoft Intune Application Deployment Design Guide</h3>
           <p>Designing reliable application deployment with Microsoft Intune.</p>
-          <div><span class="meta" style="display:inline-block;min-width:78px;margin:0">Paperback</span><a class="link" href="https://www.amazon.co.uk/dp/B0HGLPZ2D3" target="_blank" rel="noopener">Amazon UK</a> &middot; <a class="link" href="https://www.amazon.com/dp/B0HGLPZ2D3" target="_blank" rel="noopener">Amazon US</a></div>
+          <div class="buy"><span class="lbl">Paperback</span><a class="pill" href="https://www.amazon.co.uk/dp/B0HGLPZ2D3" target="_blank" rel="noopener" aria-label="Paperback on Amazon UK">UK</a><a class="pill" href="https://www.amazon.com/dp/B0HGLPZ2D3" target="_blank" rel="noopener" aria-label="Paperback on Amazon US">US</a></div>
         </div>
         <div class="card">
           <img class="book-img" src="images/intune-win32-implementation-guide.jpg" alt="Microsoft Intune Application Implementation Guide: Win32 Application Deployment cover" loading="lazy" width="480">
           <h3>Microsoft Intune Application Implementation Guide: Win32 Application Deployment</h3>
           <p>Packaging, deploying and troubleshooting Win32 applications in Microsoft Intune.</p>
-          <div><span class="meta" style="display:inline-block;min-width:78px;margin:0">Paperback</span><a class="link" href="https://www.amazon.co.uk/dp/B0HPL58HRZ" target="_blank" rel="noopener">Amazon UK</a> &middot; <a class="link" href="https://www.amazon.com/dp/B0HPL58HRZ" target="_blank" rel="noopener">Amazon US</a></div>
+          <div class="buy"><span class="lbl">Paperback</span><a class="pill" href="https://www.amazon.co.uk/dp/B0HPL58HRZ" target="_blank" rel="noopener" aria-label="Paperback on Amazon UK">UK</a><a class="pill" href="https://www.amazon.com/dp/B0HPL58HRZ" target="_blank" rel="noopener" aria-label="Paperback on Amazon US">US</a></div>
         </div>
         <div class="card">
           <img class="book-img" src="images/intune-device-configuration-design-guide.jpg" alt="Microsoft Intune Windows Device Configuration Design Guide cover" loading="lazy" width="480">
           <h3>Microsoft Intune Windows Device Configuration Design Guide</h3>
           <p>Designing a maintainable Windows device configuration strategy in Microsoft Intune.</p>
-          <div><span class="meta" style="display:inline-block;min-width:78px;margin:0">Paperback</span><a class="link" href="https://www.amazon.co.uk/dp/B0HP2D9M29" target="_blank" rel="noopener">Amazon UK</a> &middot; <a class="link" href="https://www.amazon.com/dp/B0HP2D9M29" target="_blank" rel="noopener">Amazon US</a></div>
+          <div class="buy"><span class="lbl">Paperback</span><a class="pill" href="https://www.amazon.co.uk/dp/B0HP2D9M29" target="_blank" rel="noopener" aria-label="Paperback on Amazon UK">UK</a><a class="pill" href="https://www.amazon.com/dp/B0HP2D9M29" target="_blank" rel="noopener" aria-label="Paperback on Amazon US">US</a></div>
         </div>
       </div>
     </div>
