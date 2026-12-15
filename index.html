@@ -88,6 +88,22 @@
   }
   .book-cover small { font-weight: 400; opacity: .8; font-size: 12px; margin-bottom: 6px; }
 
+  .feature {
+    display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center;
+    border: 1px solid #c9ddf3; background: var(--accent); border-radius: var(--radius); padding: 24px; margin-bottom: 24px;
+  }
+  .feature img { width: 100%; height: auto; border-radius: 8px; display: block; box-shadow: 0 4px 14px rgba(11,30,60,.18); }
+  .feature h3 { font-size: 22px; margin: 0 0 8px; line-height: 1.25; }
+  .feature p { margin: 0 0 14px; color: var(--ink); }
+  .feature ul { margin: 0 0 16px; padding-left: 20px; color: var(--ink); font-size: 15px; }
+  .feature .price { font-weight: 700; font-size: 18px; margin: 0 0 14px; }
+  .feature .price s { color: var(--muted); font-weight: 400; margin-right: 6px; }
+  .pack { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px;
+    border: 1px solid #c9ddf3; background: var(--accent); border-radius: var(--radius); padding: 18px 22px; margin-bottom: 24px; }
+  .pack p { margin: 0; max-width: 620px; }
+  .pack .btn { margin: 0; }
+  @media (max-width: 760px) { .feature { grid-template-columns: 1fr; } }
+
   .coming {
     background: var(--accent); border: 1px solid #c9ddf3; border-radius: var(--radius); padding: 28px;
     display: grid; gap: 8px;
@@ -128,7 +144,7 @@
       <h1>Practical design guides and tools for Microsoft Intune and Windows Autopilot</h1>
       <p class="lead">Structured guidance, checklists and templates for IT administrators, consultants and managed service providers who need to design and deliver modern Windows deployments that work.</p>
       <a class="btn primary" href="#resources">Get the free resources</a>
-      <a class="btn ghost" href="#books">See the books</a>
+      <a class="btn ghost" href="#toolkits">See the Complete Kit</a>
     </div>
   </div>
 
@@ -136,6 +152,10 @@
     <div class="wrap">
       <h2>Free resources</h2>
       <p class="intro">Printable checklists and templates that accompany the books. Free to download and use in your own projects. No sign-up required.</p>
+      <div class="pack">
+        <p><strong>Want them all in one download?</strong> Get the Windows Autopilot Project Checklists pack: all four checklists, an editable Word version of the readiness assessment and a Start Here guide. Free, or pay what you like.</p>
+        <a class="btn primary" href="https://tpauser0.gumroad.com/l/windows-autopilot-project-checklists" target="_blank" rel="noopener">Get the free pack</a>
+      </div>
       <div class="grid">
         <div class="card">
           <span class="tag">Checklist</span>
@@ -209,15 +229,39 @@
     <div class="wrap">
       <h2>Toolkits</h2>
       <p class="intro">Editable Word and Excel toolkits for discovery, design and implementation, so you can deliver projects without starting from a blank page.</p>
+      <div class="feature">
+        <img src="images/autopilot-complete-kit.jpg" alt="Windows Autopilot Complete Kit: two guides and two toolkits" loading="lazy" width="1000" height="563">
+        <div>
+          <span class="tag">Best value</span>
+          <h3>Windows Autopilot Complete Kit</h3>
+          <p>Everything for an Autopilot project, from discovery and design to build, pilot and handover, in one download.</p>
+          <ul>
+            <li>Windows Autopilot Design Guide, Second Edition (173-page PDF)</li>
+            <li>Deployment Profile Implementation Guide (56-page PDF)</li>
+            <li>Design &amp; Discovery and Deployment &amp; Implementation toolkits (Excel, 48 worksheets)</li>
+            <li>Commercial use licence for client work</li>
+          </ul>
+          <p class="price"><s>&pound;90.98</s> &pound;59 &middot; save 35%</p>
+          <a class="btn primary" href="https://tpauser0.gumroad.com/l/windows-autopilot-complete-kit" target="_blank" rel="noopener">Get the Complete Kit</a>
+        </div>
+      </div>
       <div class="grid">
         <div class="card">
-          <h3>Windows Autopilot toolkits</h3>
-          <p>Discovery, design and deployment toolkits for Windows Autopilot projects.</p>
-          <a class="link" href="https://tpauser0.gumroad.com/" target="_blank" rel="noopener">View toolkits</a>
+          <span class="tag">Excel &middot; &pound;29</span>
+          <h3>Windows Autopilot Design &amp; Discovery Toolkit</h3>
+          <p>A 24-worksheet workbook for discovery, requirements and design decisions, with a commercial use licence.</p>
+          <a class="link" href="https://tpauser0.gumroad.com/l/windows-autopilot-design-discovery-toolkit" target="_blank" rel="noopener">View toolkit</a>
         </div>
         <div class="card">
-          <h3>Intune toolkits</h3>
-          <p>Toolkits for Intune device configuration and Win32 application deployment.</p>
+          <span class="tag">Excel &middot; &pound;29</span>
+          <h3>Windows Autopilot Deployment &amp; Implementation Toolkit</h3>
+          <p>A 24-worksheet workbook for build, testing, pilot, go-live and executive reporting, with a commercial use licence.</p>
+          <a class="link" href="https://tpauser0.gumroad.com/l/windows-autopilot-deployment-implementation-toolkit" target="_blank" rel="noopener">View toolkit</a>
+        </div>
+        <div class="card">
+          <span class="tag">Excel</span>
+          <h3>Intune application toolkits</h3>
+          <p>Discovery, design and implementation toolkits for Intune application deployment.</p>
           <a class="link" href="https://tpauser0.gumroad.com/" target="_blank" rel="noopener">View toolkits</a>
         </div>
       </div>
